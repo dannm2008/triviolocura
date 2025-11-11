@@ -1,2 +1,0 @@
-# triviolocura
-actualizacion de triviolocura
